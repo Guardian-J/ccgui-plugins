@@ -2,27 +2,38 @@
   "id": "ai-quota-monitor",
   "repo": "libo-zhou/ccgui-plugin-ai-quota-monitor",
   "tier": "js",
-  "version": "0.5.1",
-  "minAppVersion": "1.0.8",
-  "sdkVersion": "^0.3.7",
+  "version": "0.7.6",
+  "updatedAt": "2026-12-19T15:07:57Z",
+  "minAppVersion": "1.2.1",
+  "sdkVersion": "^0.3.25",
   "permissions": [
     "storage",
     "events",
     "ui:status-bar",
     "ui:command",
     "exec:omp",
+    "exec:agy",
     "exec:node",
     "network:chatgpt.com",
-    "network:copilot.tencent.com"
+    "network:copilot.tencent.com",
+    "network:127.0.0.1:4096",
+    "network:management-api.x.ai:443",
+    "network:opencode.ai:443",
+    "network:open.bigmodel.cn:443",
+    "network:api.z.ai:443",
+    "network:api.kimi.com:443",
+    "network:models.dev:443",
+    "limits.read"
   ],
   "sha256": {
-    "main.js": "7f4a4842fcc4128355dd63f619b43e0c6475ddb62cf7be063f48182ec1142a4f",
-    "manifest.json": "bc663cb5f9688f72edcc2fe750db07ecac5b623cff6dcd585d2b5a05bd33d285",
-    "styles.css": "79d6521a9e3387903b7a8f866c3c6a6ac8d6770fd7dae0a96490c931792c3134",
-    "usage-scanner.cjs": "96b2e573f04726a37914f8805724342e8a9004de96e05801b95abf408c76ad8e"
+    "manifest.json": "def5c6cc10312c2ff9ab08f026801968c650eadd729b9689d859f3cd05df4b71",
+    "main.js": "fb2e235c0f2cd6f4ddeab2cd88780d56526b4da944f76bb9e59024ea5bc595ca",
+    "usage-scanner.cjs": "76cf1bf5fe66bf0ee76f5f5052c500e2a29c936d36a2e5e7c622e3c2d80a99a3",
+    "styles.css": "c51ad16664b25634b56d9e29b42dfd5f311bee93c91d592633e3ac2076867ecf"
   },
   "screenshots": [
     "docs/codex-quota.png",
-    "docs/usage-stats.png"
+    "docs/usage-stats.png",
+    "docs/manage-services.png"
   ]
 }
